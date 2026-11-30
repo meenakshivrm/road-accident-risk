@@ -3,11 +3,10 @@
 
 | | |
 |---|---|
-| Authors | `<your name(s)>` |
+| Authors | `MEENAKSHI VERMA, RIYA AGARWAL` |
 | Course | Data Analysis |
-| University | `<your university>` |
-| Teacher | `<teacher name>` |
-| Date | `<submission date>` |
+| University | `BENNETT UNIVERSITY` |
+
 
 > **Read this first.** The roads in this project are real (OpenStreetMap). The **crashes are simulated**, because no public crash-level data (date, time, location) exists for Noida or Greater Noida. All accuracy figures below measure how well the model recovers the patterns built into the simulation. They are **not** evidence of how well it predicts real crashes.
 
