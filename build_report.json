@@ -1,0 +1,78 @@
+{
+  "roads_source": "OpenStreetMap via fetch_noida_roads.py",
+  "n_segments": 400,
+  "rows_train": 230400,
+  "rows_test": 57600,
+  "train_share": 0.8,
+  "thresholds": {
+    "threshold_low_max": 7,
+    "threshold_medium_max": 21
+  },
+  "class_share_train": {
+    "Low": 0.586,
+    "Medium": 0.27,
+    "High": 0.144
+  },
+  "class_share_test": {
+    "Low": 0.585,
+    "Medium": 0.271,
+    "High": 0.144
+  },
+  "reference_rows_used": 12316,
+  "sanity_check": {
+    "majority_baseline_acc": 0.585,
+    "with_history": {
+      "acc": 0.841,
+      "macro_f1": 0.821
+    },
+    "without_history": {
+      "acc": 0.821,
+      "macro_f1": 0.799
+    }
+  },
+  "config": {
+    "seed": 42,
+    "history_years": [
+      2020
+    ],
+    "train_years": [
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "test_years": [
+      2025
+    ],
+    "mean_crashes_per_scenario": 12.0,
+    "class_quantiles": [
+      0.55,
+      0.85
+    ],
+    "segment_random_effect_sd": 0.5,
+    "class_factor": {
+      "motorway": 1.2,
+      "trunk": 1.5,
+      "primary": 1.3,
+      "secondary": 1.0
+    },
+    "surface_factor": {
+      "Asphalt": 1.0,
+      "Concrete": 0.95,
+      "Gravel": 1.5
+    },
+    "poi_weights": {
+      "school": 0.12,
+      "hospital": 0.15,
+      "market": 0.1
+    },
+    "construction_rate": 0.04,
+    "construction_factor": 1.3,
+    "weather_coef": {
+      "precip": 0.08,
+      "fog_level": 0.18,
+      "low_vis": 0.1
+    },
+    "wet_surface_factor": 1.15
+  }
+}
